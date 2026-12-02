@@ -21,8 +21,8 @@ how each was made is in
 This repository needs only the four secrets, typed in from the same 1Password items:
 
 ```sh
-gh secret set MAVEN_CENTRAL_USERNAME -R landsman/creditas-api-java
-gh secret set MAVEN_CENTRAL_PASSWORD -R landsman/creditas-api-java
+gh secret set MAVEN_CENTRAL_TOKEN_USERNAME -R landsman/creditas-api-java
+gh secret set MAVEN_CENTRAL_TOKEN_PASSWORD -R landsman/creditas-api-java
 gh secret set SIGNING_KEY -R landsman/creditas-api-java          # the armored private key
 gh secret set SIGNING_KEY_PASSWORD -R landsman/creditas-api-java # its passphrase
 ```
