@@ -10,7 +10,7 @@ dependencies {
     // No Jackson type leaves the library, so a caller on Jackson 2 keeps it.
     implementation("tools.jackson.core:jackson-databind:3.3.0")
     // JacksonException, the one type the client catches, lives here.
-    implementation("tools.jackson.core:jackson-core:3.3.0")
+    implementation("tools.jackson.core:jackson-core:3.3.1")
 
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
