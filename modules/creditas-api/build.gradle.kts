@@ -8,7 +8,7 @@ dependencies {
     // Nullability annotations are part of the API, so Kotlin callers see String and String? correctly.
     api("org.jspecify:jspecify:1.0.1")
     // No Jackson type leaves the library, so a caller on Jackson 2 keeps it.
-    implementation("tools.jackson.core:jackson-databind:3.3.0")
+    implementation("tools.jackson.core:jackson-databind:3.3.1")
     // JacksonException, the one type the client catches, lives here.
     implementation("tools.jackson.core:jackson-core:3.3.0")
 
